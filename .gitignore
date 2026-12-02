@@ -9,10 +9,13 @@ lerna-debug.log*
 
 node_modules/
 .env
+
+# Ignorar bancos temporários
 *.sqlite
 *.sqlite-shm
 *.sqlite-wal
 
+# Manter o banco oficial do CineShop no Git
 !backend/data/cineshop.sqlite
 
 .DS_Store

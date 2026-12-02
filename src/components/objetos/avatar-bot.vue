@@ -6,7 +6,7 @@
         <span class="avatar">👾</span>
         <span>
           <h2>
-          {{ usuario.nome }}
+          {{ usuario?.nome || 'Usuário' }}
           </h2>
         </span>
       </button>

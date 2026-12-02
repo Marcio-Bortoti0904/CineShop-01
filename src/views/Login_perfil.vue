@@ -130,7 +130,7 @@ defineEmits(['entrar', 'sair'])
 }
 
 .login-conteudo button {
-  color: red;
+  background: red;
 }
   
 .login-conteudo h1,

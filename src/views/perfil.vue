@@ -1,13 +1,12 @@
 <template>
+  <Header
+    v-model="busca"
+    :usuario="usuario"
+    :quantidade-carrinho="quantidadeCarrinho"
+    @abrir-perfil="router.push('/perfil')"
+    @abrir-carrinho="carrinhoAberto = true"
+  />
   <main class="perfil-page">
-    <Header
-      v-model="busca"
-      :usuario="usuario"
-      :quantidade-carrinho="quantidadeCarrinho"
-      @abrir-perfil="router.push('/perfil')"
-      @abrir-carrinho="carrinhoAberto = true"
-    />
-
     <div v-if="usuario" class="container">
       <section class="profile-card">
         <div class="avatar-section">

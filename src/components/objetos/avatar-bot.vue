@@ -13,13 +13,7 @@
 </template>
 
 <script setup>
-defineProps({
-  usuario: {
-    type: Object,
-    default: null
-  }
-})
-defineEmits(['abrir'])
+import { useAuth } from '../data/avatar.js'
 const { usuario } = useAuth()
 </script>
 

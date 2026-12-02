@@ -1,6 +1,13 @@
 <template>
   <main class="pagina-produto">
-    <Header />
+    <Header
+      v-model="busca"
+      :usuario="usuario"
+      :quantidade-carrinho="quantidadeCarrinho"
+      @abrir-perfil="abrirPerfilOuLogin"
+      @abrir-carrinho="carrinhoAberto = true"
+    />
+    
     <p v-if="carregandoProduto" class="produto-nao-encontrado">Carregando produto...</p>
     <p v-else-if="erroProduto" class="produto-nao-encontrado">{{ erroProduto }}</p>
     <DetalhesProduto

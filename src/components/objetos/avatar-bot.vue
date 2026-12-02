@@ -13,7 +13,7 @@
 </template>
 
 <script setup>
-import { useAuth } from '/data/avatar.js'
+import { useAuth } from '../data/avatar.js'
 const { usuario } = useAuth()
 </script>
 

@@ -13,6 +13,8 @@ node_modules/
 *.sqlite-shm
 *.sqlite-wal
 
+!backend/data/cineshop.sqlite
+
 .DS_Store
 dist
 dist-ssr

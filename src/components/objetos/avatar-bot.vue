@@ -15,6 +15,7 @@
 <script setup>
 import { useAuth } from '../data/avatar.js'
 const { usuario } = useAuth()
+import { api } from '../api.js'
 </script>
 
 <style scoped>

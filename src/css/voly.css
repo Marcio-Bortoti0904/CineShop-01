@@ -1,0 +1,66 @@
+/* ========================================
+   VARIÁVEIS EXCLUSIVAS DA VOLY
+======================================== */
+.voly-page {
+  --voly-bg-dark: #0d0b14;
+  --voly-panel-bg: #161324;
+
+  --voly-primary: #565cff;
+  --voly-secondary: #06b6d4;
+
+  --voly-muted: #9ca3af;
+
+  --voly-border: #2a2838;
+
+  /* Fonte herdada do global.css */
+  font-family: 'MinhaFonte', sans-serif;
+
+  color: #f3f4f6;
+
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 20px;
+}
+
+/* ========================================
+   ÁREA PRINCIPAL
+======================================== */
+
+.voly-page .main-stage {
+  display: flex;
+  flex: 1;
+
+  gap: 20px;
+  align-items: center;
+
+  min-height: 0;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 768px) {
+  .voly-page {
+    padding: 12px;
+  }
+
+  .voly-page .main-stage {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .voly-page .voly-image {
+    width: 140px;
+  }
+
+  .voly-page .chat-area {
+    width: 100%;
+    height: 500px;
+    max-height: none;
+  }
+}

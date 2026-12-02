@@ -1,0 +1,29 @@
+{
+  "name": "cineshop-backend",
+  "version": "1.2.0",
+  "description": "API REST do CineShop com Node.js, Express e SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "cineshop",
+    "api",
+    "express",
+    "sqlite"
+  ],
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.8",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

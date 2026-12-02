@@ -20,6 +20,7 @@ defineProps({
   }
 })
 defineEmits(['abrir'])
+const { usuario } = useAuth()
 </script>
 
 <style scoped>

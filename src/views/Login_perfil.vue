@@ -124,14 +124,6 @@ defineEmits(['entrar', 'sair'])
   color: white;
   font-family: 'MinhaFonte', sans-serif;
 }
-
-.login-conteudo h1 {
-  color: blue;
-}
-
-.login-conteudo button {
-  background: red;
-}
   
 .login-conteudo h1,
 .login-conteudo h3,

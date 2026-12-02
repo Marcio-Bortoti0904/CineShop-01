@@ -6,9 +6,7 @@
         <span class="avatar">👾</span>
         <span>
           <h2>
-          {{ usuario
-            ? (usuario.role === 'seller' ? 'VENDEDOR' : 'USUÁRIO')
-            : 'ENTRAR' }}
+          {{ usuario.nome }}
           </h2>
         </span>
       </button>

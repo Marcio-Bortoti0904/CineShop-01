@@ -320,6 +320,17 @@ function alterarQuantidade({ id, quantidade }) {
 ====================================================== */
 
 .perfil-page {
+  --bg-dark: #0d0f14;
+  --surface-bg: #1f2430;
+  --border-color: #323949;
+  --accent-primary: #7c3aed;
+  --accent-hover: #6d28d9;
+  --accent-cyan: #06b6d4;
+  --danger-color: #e11d48;
+  --danger-hover: #be123c;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -334,40 +345,9 @@ function alterarQuantidade({ id, quantidade }) {
   box-sizing: border-box;
 }
 
-
 /* ======================================================
    2. CABEÇALHO
 ====================================================== */
-
-.navbar {
-  background-color: #161922;
-  border-bottom: 4px solid var(--border-color);
-
-  padding: 1.2rem 2rem;
-
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-
-}
-
-.status-badge {
-  font-size: 0.65rem;
-
-  background-color: rgba(6, 182, 212, 0.15);
-  color: var(--accent-cyan);
-
-  border: 2px solid var(--accent-cyan);
-  padding: 6px 10px;
-
-}
-
-#logo {
-  width: 140px;
-  height: 120px;
-  object-fit: contain;
-  padding: 2px;
-}
 
 /* ======================================================
    3. CARTÃO DE PERFIL

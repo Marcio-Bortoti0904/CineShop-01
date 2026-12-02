@@ -13,9 +13,13 @@
 </template>
 
 <script setup>
-import { useAuth } from '../data/avatar.js'
-const { usuario } = useAuth()
-import { api } from '../api.js'
+defineProps({
+  usuario: {
+    type: Object,
+    default: null
+  }
+})
+defineEmits(['abrir'])
 </script>
 
 <style scoped>
